@@ -3,7 +3,7 @@ We will begin by creating a new issue, to represent a new to-do item that you wi
 1. Navigate to the issues dashboard by clicking the `Issues` button in the top navigation bar.
 
 2. Click the `New issue` button in the top right.
-<img src="https://github.com/uoa-ece209/my-github-tutorial/assets/44986932/ed9c57d4-54a7-4eee-9323-74229d602e09" width="75%">
+<img src="https://github.com/uoa-ece209/my-github-tutorial/assets/44986932/23be61a6-b0ee-4598-b405-0b3cab889e02" width="75%">
 
 3. Title the new issue with `Add my name to the README`.
 
@@ -15,10 +15,10 @@ We will begin by creating a new issue, to represent a new to-do item that you wi
 5. Assign the issue to yourself using the right-hand sidebar.
 
 6. Label the issue with `documentation`.
-<img src="https://github.com/uoa-ece209/my-github-tutorial/assets/44986932/45ad7cb5-4aed-45e7-b1b4-77502eb03a0b" width="75%">
+<img src="https://github.com/uoa-ece209/my-github-tutorial/assets/44986932/3444d131-cefd-4351-991d-0d197828096d" width="75%">
 
 7. Click `Submit new issue`.
-<img src="https://github.com/uoa-ece209/my-github-tutorial/assets/44986932/80f764f2-0eaa-4433-8ae3-120be09855fb" width="75%">
+<img src="https://github.com/uoa-ece209/my-github-tutorial/assets/44986932/ab8e2743-b1ca-4982-82ff-aed6b1d46307" width="75%">
 
 > 🎉 **Congratulations!**  
 > You have just created your first GitHub issue!
