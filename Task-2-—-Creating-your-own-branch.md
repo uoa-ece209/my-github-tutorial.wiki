@@ -41,12 +41,12 @@ Fortunately, GitHub Desktop makes this extremely easy.
 1. Follow the same steps as for `my-git-tutorial` to clone this repository to your local machine.
 
 2. Once cloned, click the `Current branch: main` button in the top bar.
-<img src="https://github.com/uoa-ece209/my-github-tutorial/assets/44986932/9ef14ab9-401d-4a4c-8a67-a74d27e20dc1" width="50%">
+<img src="https://github.com/uoa-ece209/my-github-tutorial/assets/44986932/9ef14ab9-401d-4a4c-8a67-a74d27e20dc1" width="75%">
 
 3. Click `New branch`.
 
 4. Name the new branch with `readme-name`.
-<img src="https://github.com/uoa-ece209/my-github-tutorial/assets/44986932/aeffdb62-03f0-4c9d-b85b-fcf3bd1bb30b" width="50%">
+<img src="https://github.com/uoa-ece209/my-github-tutorial/assets/44986932/aeffdb62-03f0-4c9d-b85b-fcf3bd1bb30b" width="75%">
 
 5. Click `Create branch`.
 
@@ -61,7 +61,7 @@ Fortunately, GitHub Desktop makes this extremely easy.
 	```
 
 9. Use GitHub Desktop to commit the changes as `Add name to README (#1)`.
-<img src="https://github.com/uoa-ece209/my-github-tutorial/assets/44986932/fa58242e-54e8-479c-aa9c-26a9db3a2537" width="50%">
+<img src="https://github.com/uoa-ece209/my-github-tutorial/assets/44986932/fa58242e-54e8-479c-aa9c-26a9db3a2537" width="75%">
 
 10. Click the `Current branch` button again, and switch to `main`.
 
