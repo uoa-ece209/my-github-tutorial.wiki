@@ -212,3 +212,8 @@ In this case, Git is unable to automatically merge these changes, as it cannot i
 > :tada: **Congratulations!**  
 > You have just fixed your first 'complex' merge conflict!  
 > Remember to breathe, remember the fundamentals, and use the internet if you get stuck.
+
+> ✨ Well done for making it to the end!  
+> I give my personal guarantee that the effort you have put towards these tutorials will pay dividends during this course, and moving forward.  
+> If there is still anything that is unclear, or that you think could be improved, please let me know!  
+> \- [@JamesNZL](https://jamesnzl.xyz)
