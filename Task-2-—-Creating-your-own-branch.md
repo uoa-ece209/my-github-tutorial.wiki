@@ -1,6 +1,6 @@
 Lets get started on Issue #1—we need to add our name to the `README.md` file!
 
-## What are branches?
+# What are branches?
 
 We will do this creating a new *branch*.
 
@@ -15,7 +15,7 @@ For some further reading with visual examples:
 - [About branches - GitHub Docs](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches)
 - [Git Branch | Atlassian Git Tutorial](https://www.atlassian.com/git/tutorials/using-branches)
 
-## Typical Workflow
+# Typical Workflow
 
 Branches are *incredible powerful*, but, equally, can be incredibly *complex*.
 
@@ -32,7 +32,7 @@ For your project, a simple branching approach like the one outlined below should
 > Altium files are *binary* files rather than *text* files, meaning Git cannot easily track changes (at least not in a human-readable manner).
 > For your PCB work in Altium, you should maintain a single Altium-specific branch until the design is complete.
 
-## Creating a Branch
+# Creating a Branch
 
 Right, so let's discuss how you actually *create* a branch.
 
