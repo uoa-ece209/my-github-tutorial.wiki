@@ -1,5 +1,3 @@
-# Task 3 — Creating a Pull Request
-
 We've created a to-do, and now made the change—but, our name still isn't in the [`README`](../)!
 
 That's because our change is still on a different branch, and needs to be *merged* into `main`.
