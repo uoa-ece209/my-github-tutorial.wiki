@@ -33,6 +33,7 @@ That's because our change is still on a different branch, and needs to be *merge
 > 💡**Note**  
 > Notice that the `#1` in our commit message has been auto-linked with our issue!
 <img src="https://github.com/uoa-ece209/my-github-tutorial/assets/44986932/f8111a4b-9da7-4596-b866-c3e13dee65a7" width="75%">
+<img src="https://github.com/uoa-ece209/my-github-tutorial/assets/44986932/f96b22dc-e49c-47ec-b906-8a8fef96f055" width="75%">
 
 > 🎉 **Congratulations!**  
 > You have just created your first pull request!
