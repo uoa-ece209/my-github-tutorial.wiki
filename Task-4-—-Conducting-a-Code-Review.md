@@ -5,7 +5,7 @@ Although pull request authors can't approve their own pull requests (that'd be c
 1. From the pull request, click on the `Files changed` button below the title.
 <img src="https://github.com/uoa-ece209/my-github-tutorial/assets/44986932/269a1bc5-c691-44f9-9d39-937897d73ef9" width="75%">
 
-2. Examine the *diff*s that are being shown to you—this page shows *everything* that has changed between the being being merged (`readme-name`) and the branch being merged *into* (`main`).
+2. Examine the *diff*s that are being shown to you—this page shows *everything* that has changed between the branch being merged (`readme-name`) and the branch being merged *into* (`main`).
 	> 💡 **Note**  
 	> If you are unsatisfied with something, you can click on the specific line and leave a comment to request changes before merging.
 <img src="https://github.com/uoa-ece209/my-github-tutorial/assets/44986932/14598de3-3cef-467b-9620-23c7aaebf4f4" width="75%">
