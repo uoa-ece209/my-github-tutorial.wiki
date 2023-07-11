@@ -137,7 +137,10 @@ In this case, Git is unable to automatically merge these changes, as it cannot i
 
 4. Click the `open this in GitHub Desktop` link beside the greyed-out `Merge pull request` button.
 	> This will switch your local repository to the `conflict-branch` branch.  
-	>  To fix this merge conflict, **we must first merge `main` into the `conflict-branch`, so Git can see that only one branch has new changes**—rather than the two branches being simultaneously *ahead* and *behind* each other, we want only `conflict-branch` to be *ahead* of `main`.
+	> To fix this merge conflict, **we must first merge `main` into the `conflict-branch`, so Git can see that only one branch has new changes**—rather than the two branches being simultaneously *ahead* and *behind* each other, we want only `conflict-branch` to be *ahead* of `main`.
+	> **Note**  
+	> The reason that we must merge `main` into `conflict-branch` first, rather than `conflict-branch` directly into `main`, is because we are wanting to still use the pull request we have created.  
+	> If we were to merge `conflict-branch` directly into `main`, we'd skip the pull request step.
 
 5. Click the `Current branch: conflict-branch` button in the top bar.
 
