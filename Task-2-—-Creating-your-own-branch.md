@@ -17,7 +17,7 @@ For some further reading with visual examples:
 
 # Typical Workflow
 
-Branches are *incredible powerful*, but, equally, can be incredibly *complex*.
+Branches are *incredibly powerful*, but, equally, can be incredibly *complex*.
 
 For your project, a simple branching approach like the one outlined below should suffice, and be relatively safe:
 
