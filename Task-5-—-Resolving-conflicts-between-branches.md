@@ -64,9 +64,10 @@ Currently, there are two branches that have different versions of this file—`m
 7
 8
 9
+10
 ```
 
-However, they have both added their respective changes to `foo/bar.txt`, where they each have
+However, they have both added their respective changes to `foo/bar.txt`, where they each have  
 **`main`**
 ```
 1
