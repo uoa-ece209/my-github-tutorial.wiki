@@ -15,6 +15,9 @@ For some further reading with visual examples:
 - [About branches - GitHub Docs](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches)
 - [Git Branch | Atlassian Git Tutorial](https://www.atlassian.com/git/tutorials/using-branches)
 
+> 💡 **Note**   
+> Another *outstanding* resource to help you learn branches can be found at [Learn Git Branching](https://learngitbranching.js.org/).
+
 # Typical Workflow
 
 Branches are *incredibly powerful*, but, equally, can be incredibly *complex*.
