@@ -13,7 +13,7 @@ Second, understand that it will come with experience—you'll be running head-fi
 
 Let's get started!
 
-# Scenario
+## Scenario
 
 In this task, you want the file `foo/bar.txt` to have the final contents of
 ```
@@ -51,9 +51,9 @@ In this task, you want the file `foo/bar.txt` to have the final contents of
 10
 ```
 
-Currently, there are two branches that have different versions of this file—`main` and `conflict-branch`.
+To complete this task, you will need to create a new branch, `conflict-branch`.
 
-`conflict-branch` was taken off `main` from the common base of
+Currently, `main` has the version below:
 ```
 1
 2
@@ -64,37 +64,9 @@ Currently, there are two branches that have different versions of this file—`m
 7
 8
 9
-10
 ```
 
-However, they have both added their respective changes to `foo/bar.txt`, where they each have  
-**`main`**
-```
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-
-1
-3
-5
-7
-9
-
-2
-4
-6
-8
-10
-```
-
-**`conflict-branch`**
+Create a new branch off of `main` called `conflict-branch`, and update its version of `foo/bar.txt` to the following:
 ```
 1
 2
@@ -120,15 +92,47 @@ However, they have both added their respective changes to `foo/bar.txt`, where t
 9
 ```
 
-In other words, you need to 'weave' the two files together.
+Commit your changes.
+
+Publish the `conflict-branch` to GitHub, and push your commit to the remote.
+
+Switch to the `main` branch, and update its version of `foo/bar.txt` to the following:
+```
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+
+1
+3
+5
+7
+9
+
+2
+4
+6
+8
+10
+```
+
+Commit and push your changes.
+
+This will produce two branches with conflicting changes to `foo/bar.txt`, where you need to 'weave' the two files together.
 
 We expect there to be a merge conflict in this case, as both branches have *changed the same lines* in the *same file* since the child branch was taken off the parent.
 
 In this case, Git is unable to automatically merge these changes, as it cannot infer the specific way you would like it to combine the changes. For instance, you could want all the even numbers followed by the odds, vice-versa, the desired solution, or some other combination.
 
-# Solution
+## Solution
 
-1. Create a new pull request to merge the supplied `conflict-branch` into `main`.
+1. Create a new pull request to merge `conflict-branch` into `main`.
 
 2. You'll be met with a warning that `❌ Can't automatically merge.`, but fear not, continue below.
 <img src="https://github.com/uoa-ece209/my-github-tutorial/assets/44986932/8f487ccf-e50c-4757-86fb-effac51eff38" width="75%">
